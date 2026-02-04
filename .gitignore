@@ -1,0 +1,16 @@
+
+# Terraform local directories
+.terraform/
+modules/.terraform/
+modules/ec2/.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Crash logs
+crash.log
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
